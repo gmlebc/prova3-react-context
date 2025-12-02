@@ -6,7 +6,7 @@ export default function CategoryList() {
   const { categories } = useTask();
 
   return (
-    <div>
+    <div className="categoria">
       <h2>Categorias</h2>
       {categories.map(cat => (
         <div key={cat.id} >
